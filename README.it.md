@@ -9,6 +9,10 @@ Firmata BoduareLabs. Gira su **Catalina (10.15)** in poi, Intel e Apple Silicon.
 
 *Finestra V2: stato USB+VLM, obiettivo, piano editabile, vista numerata, log locali (mockup fedele al codice tkinter).*
 
+![AppAgent V2 in esecuzione: piano, vista numerata e log mentre apre TextEdit](docs/demo-appagent-it.gif)
+
+*Esecuzione V2: piano, vista numerata e log mentre apre TextEdit.*
+
 ![Pagina di presentazione](docs/screenshot-pagina.png)
 
 *La dashboard di presentazione del progetto.*
