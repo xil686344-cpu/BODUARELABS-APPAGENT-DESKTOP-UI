@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+dist/
+build/
+*.spec
+# segreti e log locali
+.env
+*.key
+logs/*.log
+logs/*.jsonl
+# artefatti macOS
+*.dmg
+*.pkg
+.DS_Store
+# modelli locali (grandi)
+models/
+*.gguf
