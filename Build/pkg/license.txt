@@ -1,0 +1,4 @@
+AppAgent Desktop - Licenza d'uso BoduareLabs v1.0
+Uso consentito sulle postazioni della ditta e sui Mac autorizzati.
+Vietata la redistribuzione pubblica senza autorizzazione.
+(c) BoduareLabs - MIT, vedi LICENSE.
