@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<installer-gui-script minSpecVersion="1">
+  <title>AppAgent Desktop (BoduareLabs)</title>
+  <welcome file="welcome.html"/>
+  <license file="license.txt"/>
+  <options customize="never" require-scripts="false" hostArchitectures="x86_64,arm64"/>
+  <domains enable_anywhere="false" enable_currentUserHome="false" enable_localSystem="true"/>
+  <installation-check script="pm_install_check();"/>
+  <script>
+  function pm_install_check() {
+    if(!(system.compareVersions(system.version.ProductVersion,'10.15') &gt;= 0)) {
+      my.result.title = 'macOS non supportato';
+      my.result.message = 'Serve macOS 10.15 Catalina o superiore.';
+      my.result.type = 'Fatal';
+      return false;
+    }
+    return true;
+  }
+  </script>
+  <choices-outline>
+    <line choice="default">
+      <line choice="com.boduarelabs.appagent"/>
+    </line>
+  </choices-outline>
+  <choice id="default"/>
+  <choice id="com.boduarelabs.appagent" visible="false">
+    <pkg-ref id="com.boduarelabs.appagent"/>
+  </choice>
+  <pkg-ref id="com.boduarelabs.appagent" version="1.0.0" onConclusion="none">appagent-component.pkg</pkg-ref>
+</installer-gui-script>
