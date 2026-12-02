@@ -9,6 +9,10 @@ Signiert von BoduareLabs. Läuft ab **Catalina (10.15)**, Intel und Apple Silico
 
 *V2-Fenster: USB+VLM-Status, Ziel, editierbarer Plan, nummerierte Ansicht, lokale Logs (Mockup nah am tkinter-Code).*
 
+![AppAgent V2 bei der Arbeit: Plan, nummerierte Ansicht und Logs beim Öffnen von TextEdit](docs/demo-appagent-de.gif)
+
+*V2-Lauf: Plan, nummerierte Ansicht und Logs beim Öffnen von TextEdit.*
+
 ![Präsentationsseite](docs/screenshot-pagina.png)
 
 *Das Präsentations-Dashboard des Projekts.*
