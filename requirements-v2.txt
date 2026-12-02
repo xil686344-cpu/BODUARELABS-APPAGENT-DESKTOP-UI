@@ -1,0 +1,8 @@
+# V2 offline — tutto opzionale (stdlib + screencapture bastano per partire).
+# Pin con wheel per Python 3.8 + macOS 10.15 Intel. Niente opencv normale
+# (dipendenze GUI assenti su Catalina): solo headless.
+pyautogui==0.9.54; sys_platform == "darwin"
+Pillow==9.5.0
+mss==6.1.0
+opencv-python-headless==4.5.5.64
+requests==2.31.0
