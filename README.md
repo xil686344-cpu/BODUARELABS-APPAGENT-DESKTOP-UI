@@ -9,6 +9,10 @@ Signed by BoduareLabs. Runs on **Catalina (10.15)** and later, Intel and Apple S
 
 *V2 window: USB+VLM status, goal, editable plan, numbered view, local logs (mockup faithful to the tkinter code).*
 
+![AppAgent V2 running: plan, numbered view and logs while opening TextEdit](docs/demo-appagent-en.gif)
+
+*V2 run: plan, numbered view and logs while opening TextEdit.*
+
 ![Intro page](docs/screenshot-pagina.png)
 
 *The project's presentation dashboard.*
