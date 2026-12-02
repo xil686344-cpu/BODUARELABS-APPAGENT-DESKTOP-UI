@@ -9,6 +9,10 @@ Firmada por BoduareLabs. Funciona en **Catalina (10.15)** y posteriores, Intel y
 
 *Ventana V2: estado USB+VLM, objetivo, plan editable, vista numerada, logs locales (maqueta fiel al código tkinter).*
 
+![AppAgent V2 en ejecución: plan, vista numerada y logs mientras abre TextEdit](docs/demo-appagent-es.gif)
+
+*Ejecución V2: plan, vista numerada y logs mientras abre TextEdit.*
+
 ![Página de presentación](docs/screenshot-pagina.png)
 
 *El panel de presentación del proyecto.*
