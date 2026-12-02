@@ -9,6 +9,10 @@ Signée par BoduareLabs. Fonctionne sur **Catalina (10.15)** et versions suivant
 
 *Fenêtre V2 : état USB+VLM, objectif, plan éditable, vue numérotée, logs locaux (maquette fidèle au code tkinter).*
 
+![AppAgent V2 en exécution : plan, vue numérotée et logs pendant l'ouverture de TextEdit](docs/demo-appagent-fr.gif)
+
+*Exécution V2 : plan, vue numérotée et logs pendant l'ouverture de TextEdit.*
+
 ![Page de présentation](docs/screenshot-pagina.png)
 
 *Le tableau de bord de présentation du projet.*
