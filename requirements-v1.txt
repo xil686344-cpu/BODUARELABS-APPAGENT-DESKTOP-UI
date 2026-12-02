@@ -1,0 +1,5 @@
+# V1 cloud — tutto opzionale (stdlib basta per partire).
+# Pin compatibili Python 3.8 + macOS 10.15 Intel.
+pyautogui==0.9.54; sys_platform == "darwin"
+Pillow==9.5.0
+mss==6.1.0
