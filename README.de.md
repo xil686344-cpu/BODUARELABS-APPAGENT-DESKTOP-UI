@@ -5,7 +5,7 @@
 ![AppAgent V2 offline USB](docs/screenshot-v2-de.png)
 
 macOS-Desktop-UI für Agenten, die den Computer benutzen: **V1 Cloud + V2 offline USB**.
-BoduareLabs ©. Läuft ab **Catalina (10.15)**, Intel und Apple Silicon.
+BoduareLabs ©. Läuft ab **Catalina (10.15)** — inkl. **Monterey (12)** auf Mac Pro 2013 (Trashcan), Intel und Apple Silicon.
 
 *V2-Fenster: USB+VLM-Status, Ziel, editierbarer Plan, nummerierte Ansicht, lokale Logs (Mockup nah am tkinter-Code).*
 
@@ -31,7 +31,7 @@ BoduareLabs ©. Läuft ab **Catalina (10.15)**, Intel und Apple Silicon.
 Gemeinsam (`src/agent_common.py`): Screenshots, Grounding-Raster, Klick/Tasten
 (pyautogui -> cliclick/osascript -> dry-run), Logs. Alles optional außer tkinter.
 
-## Schnellstart (Catalina)
+## Schnellstart (Catalina/Monterey)
 
 ```bash
 python3 --version            # python.org 3.8.x empfohlen
@@ -70,6 +70,16 @@ docs/screenshot-v2-de.png
 docs/screenshot-pagina-de.png
 Build/crea-dmg.sh Build/crea-pkg.sh
 ```
+
+## Monterey auf Mac Pro 2013 (Trashcan): TIPPS und WORKAROUNDS
+
+Gedacht für diesen Mac: **Mac Pro 2013 (MacPro6,1, Trashcan) — 6-Kern-Xeon, 64 GB RAM, doppelte AMD FirePro D500 — mit macOS Monterey (12.x)**, dem letzten offiziellen macOS für dieses Gerät. Catalina wird weiterhin unterstützt: unten zusätzliche Hinweise für Monterey.
+
+- **Richtiges Python**: 64-Bit-Intel-Python 3.11/3.12 von python.org installieren (WEDER System-Python NOCH ARM-Builds). Test: `python3 -c "import tkinter; print('ok')"`.
+- **Start**: `python3 src/appagent_v2_ui.py` im Terminal. Bleibt das Fenster weiß, im Terminal neu starten, um den Fehler zu lesen.
+- **Lokale KI auf CPU**: Die D500 beschleunigen keine Modelle — alles läuft auf der 6-Kern-CPU. Mit 64 GB bleiben Browser + Modell offen: 7B-Modelle (`ollama pull qwen2.5-vl:7b`); die erste Antwort ist langsam, das ist normal.
+- **Rechte**: Beim ersten Start ggf. Mikrofon/Vollzugriff in Systemeinstellungen → Datenschutz & Sicherheit erlauben.
+- **WORKAROUND für `.command`**: GitHub-Dateien verlieren das Ausführungsrecht → `chmod +x *.command` vor dem Doppelklick.
 
 ## Lizenz
 
