@@ -2,7 +2,7 @@
 
 # AppAgent Desktop UI (BoduareLabs)
 
-![AppAgent V2 offline USB](docs/screenshot-v2.png)
+![AppAgent V2 offline USB](docs/screenshot-v2-de.png)
 
 macOS-Desktop-UI für Agenten, die den Computer benutzen: **V1 Cloud + V2 offline USB**.
 Signiert von BoduareLabs. Läuft ab **Catalina (10.15)**, Intel und Apple Silicon.
@@ -13,7 +13,7 @@ Signiert von BoduareLabs. Läuft ab **Catalina (10.15)**, Intel und Apple Silico
 
 *V2-Lauf: Plan, nummerierte Ansicht und Logs beim Öffnen von TextEdit.*
 
-![Präsentationsseite](docs/screenshot-pagina.png)
+![Präsentationsseite](docs/screenshot-pagina-de.png)
 
 *Das Präsentations-Dashboard des Projekts.*
 
@@ -66,11 +66,22 @@ src/agent_common.py     gemeinsame Screenshots/Grounding/Aktionen/Logs
 tools/check_env.py      Umgebungscheck
 tools/test_adb_vlm.sh   adb- + VLM-Test
 docs/setup-vlm-catalina.md
-docs/screenshot-v2.png
-docs/screenshot-pagina.png
+docs/screenshot-v2-de.png
+docs/screenshot-pagina-de.png
 Build/crea-dmg.sh Build/crea-pkg.sh
 ```
 
 ## Lizenz
 
 MIT — (c) BoduareLabs. Siehe `LICENSE`.
+
+
+
+
+
+
+
+
+
+
+<p align="center">BoduareLabs ©</p>
