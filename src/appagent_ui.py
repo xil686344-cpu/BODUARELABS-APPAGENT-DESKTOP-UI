@@ -132,13 +132,14 @@ class App:
         if not self.shot:
             self.on_shot()
         ep, key = self.endpoint.get().strip(), self.apikey.get().strip()
+        model, goal = self.model.get().strip(), self.goal.get()
         if not ep.startswith("http") or not key:
             messagebox.showwarning("Cloud", "Endpoint + API key obbligatori (o env APPAGENT_ENDPOINT/APPAGENT_API_KEY).")
             return
 
         def work():
             try:
-                steps = post_cloud(ep, key, self.model.get().strip(), self.goal.get(), self.shot)
+                steps = post_cloud(ep, key, model, goal, self.shot)
                 self.plan = steps
                 self.root.after(0, self.refresh_plan)
                 self.root.after(0, lambda: self.say("piano cloud: %d passi" % len(steps)))
