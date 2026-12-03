@@ -5,7 +5,7 @@
 ![AppAgent V2 offline USB](docs/screenshot-v2-en.png)
 
 macOS desktop UI for agents that use the computer: **V1 cloud + V2 offline USB**.
-Signed by BoduareLabs. Runs on **Catalina (10.15)** and later, Intel and Apple Silicon.
+BoduareLabs ©. Runs on **Catalina (10.15)** and later, Intel and Apple Silicon.
 
 *V2 window: USB+VLM status, goal, editable plan, numbered view, local logs (mockup faithful to the tkinter code).*
 
