@@ -1,0 +1,10 @@
+# Android: niente toolchain Python qui. Solo IntelliJ/Android Studio.
+.idea/
+*.iml
+local.properties
+.gradle/
+build/
+app/build/
+captures/
+*.apk
+*.aab
