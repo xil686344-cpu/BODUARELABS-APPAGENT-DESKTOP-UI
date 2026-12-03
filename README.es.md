@@ -5,7 +5,7 @@
 ![AppAgent V2 sin conexión USB](docs/screenshot-v2-es.png)
 
 UI de escritorio macOS para agentes que usan el ordenador: **V1 nube + V2 sin conexión USB**.
-Firmada por BoduareLabs. Funciona en **Catalina (10.15)** y posteriores, Intel y Apple Silicon.
+BoduareLabs ©. Funciona en **Catalina (10.15)** y posteriores, Intel y Apple Silicon.
 
 *Ventana V2: estado USB+VLM, objetivo, plan editable, vista numerada, logs locales (maqueta fiel al código tkinter).*
 
