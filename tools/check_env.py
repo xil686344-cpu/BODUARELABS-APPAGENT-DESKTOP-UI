@@ -6,13 +6,6 @@ import sys
 import urllib.request
 
 
-def check(name, fn):
-    try:
-        print("%-12s OK  %s" % (name, fn()))
-    except Exception as e:
-        print("%-12s MANCANTE  %s" % (name, e))
-
-
 def main():
     print("== AppAgent env check ==")
     print("python", sys.version.split()[0])
