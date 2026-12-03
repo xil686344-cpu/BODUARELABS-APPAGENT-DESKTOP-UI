@@ -1,0 +1,22 @@
+plugins {
+    id("com.android.application")
+}
+
+android {
+    namespace = "com.boduarelabs.appagent"
+    compileSdk = 34
+
+    defaultConfig {
+        applicationId = "com.boduarelabs.appagent"
+        minSdk = 29
+        targetSdk = 34
+        versionCode = 1
+        versionName = "1.0.0"
+    }
+    buildTypes {
+        release {
+            isMinifyEnabled = false
+        }
+    }
+}
+// Zero dipendenze esterne: solo SDK Android (compila anche offline).
