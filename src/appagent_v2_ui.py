@@ -126,11 +126,11 @@ class App:
         cells = self.current_cells()
         if not cells:
             return
+        goal, size = self.goal.get(), self.view["size"]
 
         def work():
             try:
-                size = self.view["size"]
-                steps = L.plan_vlm_local(self.goal.get(), cells, size)
+                steps = L.plan_vlm_local(goal, cells, size)
                 self.plan = steps
                 self.root.after(0, self.refresh_plan)
                 self.root.after(0, lambda: self.say("piano VLM: %d passi" % len(steps)))
