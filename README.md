@@ -5,7 +5,7 @@
 ![AppAgent V2 offline USB](docs/screenshot-v2-en.png)
 
 macOS desktop UI for agents that use the computer: **V1 cloud + V2 offline USB**.
-BoduareLabs ©. Runs on **Catalina (10.15)** and later, Intel and Apple Silicon.
+BoduareLabs ©. Runs on **Catalina (10.15)** and later — including **Monterey (12)** on Mac Pro 2013 (Trashcan), Intel and Apple Silicon.
 
 *V2 window: USB+VLM status, goal, editable plan, numbered view, local logs (mockup faithful to the tkinter code).*
 
@@ -31,7 +31,7 @@ BoduareLabs ©. Runs on **Catalina (10.15)** and later, Intel and Apple Silicon.
 Shared (`src/agent_common.py`): screenshots, grounding grid, click/type/key
 (pyautogui -> cliclick/osascript -> dry-run), logging. Everything optional except tkinter.
 
-## Quick start (Catalina)
+## Quick start (Catalina/Monterey)
 
 ```bash
 python3 --version            # python.org 3.8.x recommended
@@ -70,6 +70,16 @@ docs/screenshot-v2-en.png
 docs/screenshot-pagina-en.png
 Build/crea-dmg.sh Build/crea-pkg.sh
 ```
+
+## Monterey on Mac Pro 2013 (Trashcan): TIPS and WORKAROUNDS
+
+Written for this Mac: **Mac Pro 2013 (MacPro6,1, Trashcan) — 6-core Xeon, 64 GB RAM, dual AMD FirePro D500 — running macOS Monterey (12.x)**, the last official macOS for this machine. Catalina is still supported: below are extra notes for Monterey.
+
+- **Right Python**: install 64-bit Intel Python 3.11/3.12 from python.org (NOT system Python, NOT ARM builds). Test: `python3 -c "import tkinter; print('ok')"`.
+- **Launch**: `python3 src/appagent_v2_ui.py` from Terminal. If the window stays blank, relaunch from Terminal to read the error.
+- **Local AI on CPU**: the D500s don't accelerate models — everything runs on the 6-core CPU. With 64 GB keep browser + model open: use 7B models (`ollama pull qwen2.5-vl:7b`); the first answer is slow, that's normal.
+- **Permissions**: on first launch allow Microphone/Full Disk Access in System Settings → Privacy & Security if requested.
+- **WORKAROUND for `.command` files**: files from GitHub lose the exec bit → `chmod +x *.command` before double-clicking.
 
 ## License
 
