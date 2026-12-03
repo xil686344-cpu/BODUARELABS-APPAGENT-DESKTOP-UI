@@ -5,7 +5,7 @@
 ![AppAgent V2 offline USB](docs/screenshot-v2-it.png)
 
 Desktop UI macOS per agenti che usano il computer: **V1 cloud + V2 offline USB**.
-BoduareLabs ©. Gira su **Catalina (10.15)** in poi, Intel e Apple Silicon.
+BoduareLabs ©. Gira su **Catalina (10.15)** in poi — **Monterey (12)** su Mac Pro 2013 (Trashcan) incluso, Intel e Apple Silicon.
 
 *Finestra V2: stato USB+VLM, obiettivo, piano editabile, vista numerata, log locali (mockup fedele al codice tkinter).*
 
@@ -31,7 +31,7 @@ BoduareLabs ©. Gira su **Catalina (10.15)** in poi, Intel e Apple Silicon.
 Comune (`src/agent_common.py`): screenshot, griglia grounding, click/type/key
 (pyautogui -> cliclick/osascript -> dry-run), log. Tutto opzionale tranne tkinter.
 
-## Avvio rapido (Catalina)
+## Avvio rapido (Catalina/Monterey)
 
 ```bash
 python3 --version            # python.org 3.8.x consigliato
@@ -70,6 +70,16 @@ docs/screenshot-v2-it.png
 docs/screenshot-pagina-it.png
 Build/crea-dmg.sh Build/crea-pkg.sh
 ```
+
+## Monterey su Mac Pro 2013 (Trashcan): TIPS e WORKAROUND
+
+Pensato per questo Mac: **Mac Pro 2013 (MacPro6,1, Trashcan) — Xeon 6-core, 64 GB di RAM, doppia AMD FirePro D500 — con macOS Monterey (12.x)**, l'ultimo macOS ufficiale per questa macchina. Catalina resta supportata: sotto trovi note aggiuntive per Monterey.
+
+- **Python giusto**: installa Python 3.11/3.12 Intel a 64 bit da python.org (NON il Python di sistema, NON build ARM). Prova: `python3 -c "import tkinter; print('ok')"`.
+- **Avvio**: `python3 src/appagent_v2_ui.py` da Terminale. Se la finestra resta bianca, rilancia da Terminale per leggere l'errore.
+- **AI locale su CPU**: le D500 non accelerano i modelli — tutto gira sul 6-core. Con 64 GB tieni aperti browser + modello: usa modelli da 7B (`ollama pull qwen2.5-vl:7b`); la prima risposta è lenta, è normale.
+- **Permessi**: al primo avvio consenti Microfono/Accesso completo al disco in Impostazioni di Sistema → Privacy e Sicurezza, se richiesti.
+- **WORKAROUND `.command`**: i file da GitHub perdono il permesso di esecuzione → `chmod +x *.command` prima del doppio clic.
 
 ## Licenza
 
