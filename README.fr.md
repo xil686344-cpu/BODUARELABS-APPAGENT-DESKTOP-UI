@@ -5,7 +5,7 @@
 ![AppAgent V2 hors ligne USB](docs/screenshot-v2-fr.png)
 
 UI bureau macOS pour agents qui utilisent l'ordinateur : **V1 cloud + V2 hors ligne USB**.
-Signée par BoduareLabs. Fonctionne sur **Catalina (10.15)** et versions suivantes, Intel et Apple Silicon.
+BoduareLabs ©. Fonctionne sur **Catalina (10.15)** et versions suivantes, Intel et Apple Silicon.
 
 *Fenêtre V2 : état USB+VLM, objectif, plan éditable, vue numérotée, logs locaux (maquette fidèle au code tkinter).*
 
